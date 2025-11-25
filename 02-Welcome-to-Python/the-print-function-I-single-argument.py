@@ -1,0 +1,7 @@
+print("I'm learning Python!")
+print('I\'m learning Python!')
+print(3+6)
+print("3+6")
+print(3-1)
+print(3*1)
+print('3'+'1')

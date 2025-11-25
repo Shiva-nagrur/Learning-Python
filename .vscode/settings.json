@@ -1,0 +1,23 @@
+{
+    "editor.fontSize": 18,
+    "files.autoSave": "onFocusChange",
+    "editor.minimap.enabled": false,
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.showExecutionMessage": false,
+
+
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.envFile": "${workspaceFolder}/.env",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "python.formatting.provider": "black",
+  "python.testing.pytestEnabled": true,
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.inheritEnv": true,
+  "code-runner.executorMap": {
+    "python": "python3"
+  },
+  "code-runner.runInTerminal": true
+    
+}
